@@ -1,0 +1,4 @@
+Project Notes
+-------------
+Initial project setup.
+Learning Git workflow.
